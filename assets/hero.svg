@@ -1,0 +1,50 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="630" rx="36" fill="url(#bg)"/>
+  <circle cx="1060" cy="112" r="210" fill="url(#glowA)" fill-opacity="0.72"/>
+  <circle cx="152" cy="544" r="244" fill="url(#glowB)" fill-opacity="0.34"/>
+  <rect x="84" y="86" width="140" height="140" rx="38" fill="url(#panel)"/>
+  <rect x="87" y="89" width="134" height="134" rx="35" stroke="url(#panelFrame)" stroke-width="3"/>
+  <path
+    d="M120 126L148 188C149.6 191.4 154.8 191.4 156.4 188L185 126"
+    stroke="url(#mark)"
+    stroke-width="14"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path d="M153 126V150" stroke="#F8E7C7" stroke-width="12" stroke-linecap="round"/>
+  <text x="84" y="332" fill="#F8F0E6" font-family="Arial, sans-serif" font-size="82" font-weight="700" letter-spacing="0.6">Voxtral TTS</text>
+  <text x="84" y="408" fill="#D7C2A8" font-family="Arial, sans-serif" font-size="32" font-weight="500">
+    A warmer voice workspace for the live Mistral text-to-speech demo
+  </text>
+  <rect x="84" y="456" width="472" height="70" rx="35" fill="rgba(248,240,230,0.08)" stroke="rgba(248,240,230,0.16)"/>
+  <text x="118" y="500" fill="#E6B16B" font-family="Arial, sans-serif" font-size="28" font-weight="700">voxtraltts.online</text>
+  <text x="614" y="504" fill="#F2E5D7" font-family="Arial, sans-serif" font-size="28" font-weight="500">Studio-first text to speech, less generic AI gloss</text>
+  <defs>
+    <linearGradient id="bg" x1="58" y1="26" x2="1132" y2="610" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#15100D"/>
+      <stop offset="0.48" stop-color="#281B14"/>
+      <stop offset="1" stop-color="#3A261A"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="96" y1="92" x2="214" y2="220" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#211712"/>
+      <stop offset="1" stop-color="#38261B"/>
+    </linearGradient>
+    <linearGradient id="panelFrame" x1="94" y1="92" x2="214" y2="222" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F2CB8D"/>
+      <stop offset="1" stop-color="#B97D3F"/>
+    </radialGradient>
+    <linearGradient id="mark" x1="120" y1="126" x2="185" y2="188" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F7E1BC"/>
+      <stop offset="0.55" stop-color="#E2AB67"/>
+      <stop offset="1" stop-color="#C27B3A"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1060 112) rotate(90) scale(210)">
+      <stop stop-color="#C2813E"/>
+      <stop offset="1" stop-color="#C2813E" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(152 544) rotate(90) scale(244)">
+      <stop stop-color="#8B5A31"/>
+      <stop offset="1" stop-color="#8B5A31" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+</svg>
